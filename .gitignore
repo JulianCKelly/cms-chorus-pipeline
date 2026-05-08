@@ -1,0 +1,10 @@
+# created by virtualenv automatically
+.venv/
+.env
+.env.local
+data/raw/
+data/extracted/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
